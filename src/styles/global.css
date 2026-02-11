@@ -1,0 +1,56 @@
+:root {
+  --color-bg: #1a1c2c;
+  /* Night Blue */
+  --color-text: #f4f4f4;
+  --color-gold: #ffcc00;
+  /* Gold lights/plates */
+  --color-pink: #ff99cc;
+  /* Soft pink hearts */
+  --color-museum-wall: #2d3047;
+  --color-museum-floor: #3e2731;
+
+  --font-pixel: 'PixelFont', monospace;
+}
+
+@font-face {
+  font-family: 'PixelFont';
+  src: url('/assets/fonts/Minecraft.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-pixel), monospace;
+  overflow: hidden;
+  /* Prevent native scroll */
+  width: 100vw;
+  height: 100vh;
+  /* Pixel art rendering */
+  image-rendering: -moz-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  pointer-events: none;
+  user-drag: none;
+}
